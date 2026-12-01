@@ -6,7 +6,7 @@ first-time visitor on a phone into a customer: **Directions**, **LINE**, **Call*
 - Plain HTML, CSS and JavaScript. **No build step, no frameworks, no trackers, no CDN.**
 - **Everything shop-specific is in one file: [`site/config.js`](site/config.js).**
 - Drag the `site` folder onto Netlify, or deploy it with the Vercel CLI, and it's live.
-- **Live demo:** https://sample-cafe-bangkok.vercel.app
+- **Live demo:** https://sample-cafe-demo.netlify.app
 
 All content is fictional demo content for "Sample Cafe". Put a real shop's details in only with the
 owner's permission.
@@ -35,6 +35,10 @@ sample-cafe/
 `pip install pillow` (Pillow 11.3 or newer, for AVIF).
 
 ---
+
+**On my portfolio:** https://sudasun.vercel.app/#sample-cafe
+
+![Sample Cafe home page on desktop](docs/screenshots/home.webp)
 
 ## Preview it on your computer
 
@@ -178,7 +182,7 @@ After changing `ADMIN_KEY`, deploy again: functions read it at deploy time.
 
 ## Deploy to Vercel (what the demo uses)
 
-The demo is live at **https://sample-cafe-bangkok.vercel.app**. `site/vercel.json` holds the
+The demo is live at **https://sample-cafe-demo.netlify.app**. `site/vercel.json` holds the
 same security and cache headers as `netlify.toml`. `site/.vercelignore` keeps tool files out of
 the upload.
 
