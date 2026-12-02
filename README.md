@@ -1,5 +1,7 @@
 # Sample Cafe: one-page website template for Bangkok cafes and shops
 
+[![Tests](https://github.com/SUDARSUN-24/sample-cafe/actions/workflows/tests.yml/badge.svg)](https://github.com/SUDARSUN-24/sample-cafe/actions/workflows/tests.yml)
+
 A fast, bilingual (Thai first, English second) one-page site for a small shop. It is built to turn a
 first-time visitor on a phone into a customer: **Directions**, **LINE**, **Call** or walking in.
 
