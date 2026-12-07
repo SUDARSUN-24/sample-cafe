@@ -13,6 +13,15 @@ first-time visitor on a phone into a customer: **Directions**, **LINE**, **Call*
 All content is fictional demo content for "Sample Cafe". Put a real shop's details in only with the
 owner's permission.
 
+| | |
+| --- | --- |
+| **What it is** | A one-page website template for small Bangkok cafes and shops, in Thai and English, shown with a made-up cafe |
+| **Live demo** | https://sample-cafe-demo.netlify.app |
+| **Stack** | HTML, CSS and JavaScript with no build step and no framework. Optional booking and voice concierge on Netlify Functions |
+| **Run it** | `node tools/serve.mjs`, then open http://localhost:8080. See [Preview it on your computer](#preview-it-on-your-computer) |
+| **Tests** | `npm test` (26 tests). They run on GitHub Actions for every push. More browser checks are listed in [Testing](#testing) |
+| **What I built** | I built all of it myself: the design, the one-file config for each shop, the image tools and the tests |
+
 ```
 sample-cafe/
 ├── site/                  ← THE WEBSITE (what visitors download).
