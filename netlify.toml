@@ -19,10 +19,11 @@
     #  - img data: — the tiny blurred photo placeholders are data: URIs.
     #  - frame-src — the map preview (OpenStreetMap, or Google if location.embed = "google").
     #    If you never use one of them, you can delete it from this line.
-    #  - connect-src 'self' — the page may only call this site's own /api (bookings, orders).
+    #  - connect-src 'self' — the page may only call this site's own /api (bookings, orders),
+    #    plus the owner's site hub visit counter (https://site-hub.baan-saffron.workers.dev).
     #  - microphone=(self) below — the voice concierge may use the microphone on this site only.
     #  - frame-ancestors 'none' — nobody may show this site inside their own frame (anti-clickjacking).
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; frame-src https://www.openstreetmap.org https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://site-hub.baan-saffron.workers.dev; media-src 'self'; manifest-src 'self'; frame-src https://www.openstreetmap.org https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
     Referrer-Policy = "strict-origin-when-cross-origin"
